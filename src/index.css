@@ -4,14 +4,12 @@
   --color-red:#f59090f0;
   --color-btn:#700040;
   --color-hvr:#6B053F;
+  --color-secondary: #2b2b2b;
 }
 
 @layer base{
   h1{
     font-size:2.5em;
-  }
-  h2{
-    font-size:1.5em
   }
 }
 
@@ -19,9 +17,10 @@
   font-family: 'Courier New', Courier, monospace;
 }
 
+
 body{
   background-image: linear-gradient(to right, #060605, #2c0715);
-  @apply text-red text-[min(4vw,1em)] pt-30
+  @apply text-red text-[min(4vw,1em)] pt-20
 }
 
 :Link{
@@ -53,4 +52,7 @@ body{
   @apply h-95 bg-black rounded-3xl border-b
 }
 
+.input{
+  @apply bg-gray-700 rounded text-gray-200 px-1 my-2
+}
 

@@ -43,7 +43,7 @@ export default function Ed(){
                     <Card className="border-0 text-[min(2.4vw,1em)]">
                         <CardHeader>Math & Sciecne Center</CardHeader>
                         <CardContent>
-                           <p>Highschool Math Program at Andrew's University</p>
+                           <p>High School Math Program at Andrew's University</p>
                         </CardContent>
                         <CardFooter>
                             <p>2018-2022</p>

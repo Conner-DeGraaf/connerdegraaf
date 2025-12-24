@@ -11,29 +11,44 @@ import {
   NavigationMenuTrigger,
   navigationMenuTriggerStyle,
 } from "@/components/ui/navigation-menu";
+import { UserAuth } from '../context/AuthContext.jsx';
 
 function NavBar(){
+
+  const { user } = UserAuth()
+
  return (
   <NavigationMenu className="fixed top-0 bg-black rounded-4xl">
     <NavigationMenuList className="flex font-semibold">
-      
-      <Avatar className="h-8 w-8 ml-2">
-        <AvatarImage src="/CTD.png"/>
-        <AvatarFallback>CTD</AvatarFallback>
-      </Avatar>
+
 
       <NavigationMenuItem>
-        <NavigationMenuLink>  <Link to='/'>Home</Link>  </NavigationMenuLink>
+        <Link to='/signin'>
+          <Avatar className="h-8 w-8 ml-2">
+            <AvatarImage src="/CTD.png"/>
+            <AvatarFallback>CTD</AvatarFallback>
+          </Avatar>
+        </Link>
       </NavigationMenuItem>
+
       <NavigationMenuItem>
-        <NavigationMenuLink>  <Link to='/aboutme'>About</Link>  </NavigationMenuLink>
+        <Link to='/'>Home</Link>
       </NavigationMenuItem>
+
       <NavigationMenuItem>
-        <NavigationMenuLink>  <Link to='/projects'>Projects</Link>  </NavigationMenuLink>
+        <Link to='/aboutme'>About</Link>
       </NavigationMenuItem>
+      
       <NavigationMenuItem>
-        <NavigationMenuLink>  <Link to='/'>Contact</Link>  </NavigationMenuLink>
+        <Link to='/projects'>Projects</Link>
       </NavigationMenuItem>
+
+      {user && 
+      <NavigationMenuItem>
+        <Link to='/contactpage'>Messages</Link>
+      </NavigationMenuItem>
+      }
+      
 
     </NavigationMenuList>
   </NavigationMenu>
